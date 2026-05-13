@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "389601811967",
+    "project_id": "fir-xflutterxauth-23910",
+    "storage_bucket": "fir-xflutterxauth-23910.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389601811967:android:4b9afe43db2bec9d311bca",
+        "android_client_info": {
+          "package_name": "com.example.konversi_suhu_bloc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-wB37C_N-X3wMhw3Hg1WV0wg6qz1Sr-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
