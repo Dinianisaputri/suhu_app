@@ -5,10 +5,17 @@
 // 'flutter create' template.
 
 // The application's name. By default this is also the title of the Flutter window.
+<<<<<<< HEAD
 PRODUCT_NAME = konversi_suhu_bloc
 
 // The application's bundle identifier
 PRODUCT_BUNDLE_IDENTIFIER = com.example.konversiSuhuBloc
+=======
+PRODUCT_NAME = suhu_app
+
+// The application's bundle identifier
+PRODUCT_BUNDLE_IDENTIFIER = com.example.suhuApp
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2026 com.example. All rights reserved.

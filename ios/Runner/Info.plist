@@ -7,7 +7,11 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
+<<<<<<< HEAD
 	<string>Konversi Suhu Bloc</string>
+=======
+	<string>Suhu App</string>
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -15,7 +19,11 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
+<<<<<<< HEAD
 	<string>konversi_suhu_bloc</string>
+=======
+	<string>suhu_app</string>
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

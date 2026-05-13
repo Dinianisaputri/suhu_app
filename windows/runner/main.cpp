@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"konversi_suhu_bloc", origin, size)) {
+=======
+  if (!window.Create(L"suhu_app", origin, size)) {
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

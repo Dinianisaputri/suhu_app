@@ -4,10 +4,17 @@ project(runner LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
+<<<<<<< HEAD
 set(BINARY_NAME "konversi_suhu_bloc")
 # The unique GTK application identifier for this application. See:
 # https://wiki.gnome.org/HowDoI/ChooseApplicationID
 set(APPLICATION_ID "com.example.konversi_suhu_bloc")
+=======
+set(BINARY_NAME "suhu_app")
+# The unique GTK application identifier for this application. See:
+# https://wiki.gnome.org/HowDoI/ChooseApplicationID
+set(APPLICATION_ID "com.example.suhu_app")
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

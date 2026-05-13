@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "konversi_suhu_bloc",
     "short_name": "konversi_suhu_bloc",
+=======
+    "name": "suhu_app",
+    "short_name": "suhu_app",
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

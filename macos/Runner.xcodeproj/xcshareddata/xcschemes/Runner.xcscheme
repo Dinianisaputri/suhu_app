@@ -15,7 +15,11 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
                BuildableName = "konversi_suhu_bloc.app"
+=======
+               BuildableName = "suhu_app.app"
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
                BlueprintName = "Runner"
                ReferencedContainer = "container:Runner.xcodeproj">
             </BuildableReference>
@@ -31,7 +35,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "konversi_suhu_bloc.app"
+=======
+            BuildableName = "suhu_app.app"
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -66,7 +74,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "konversi_suhu_bloc.app"
+=======
+            BuildableName = "suhu_app.app"
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -83,7 +95,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "konversi_suhu_bloc.app"
+=======
+            BuildableName = "suhu_app.app"
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>

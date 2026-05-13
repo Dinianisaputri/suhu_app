@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(konversi_suhu_bloc LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "konversi_suhu_bloc")
+=======
+project(suhu_app LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "suhu_app")
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

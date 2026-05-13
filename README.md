@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # konversi_suhu_bloc
+=======
+# suhu_app
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 
 A new Flutter project.
 

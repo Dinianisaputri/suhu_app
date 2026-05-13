@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "konversi_suhu_bloc" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "konversi_suhu_bloc" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "konversi_suhu_bloc.exe" "\0"
             VALUE "ProductName", "konversi_suhu_bloc" "\0"
+=======
+            VALUE "FileDescription", "suhu_app" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "suhu_app" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "suhu_app.exe" "\0"
+            VALUE "ProductName", "suhu_app" "\0"
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

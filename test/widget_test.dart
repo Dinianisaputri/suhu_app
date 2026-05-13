@@ -8,7 +8,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+<<<<<<< HEAD
 import 'package:konversi_suhu_bloc/main.dart';
+=======
+import 'package:suhu_app/main.dart';
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {

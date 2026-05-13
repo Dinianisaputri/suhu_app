@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 name: konversi_suhu_bloc
+=======
+name: suhu_app
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -30,11 +34,15 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+<<<<<<< HEAD
   firebase_core: ^3.3.0
   firebase_auth: ^5.1.0
   flutter_bloc: ^8.1.3
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
+=======
+  flutter_bloc: ^8.1.3
+>>>>>>> e400bc118aba4af3794c854bf4b7afdf94eff769
   cupertino_icons: ^1.0.8
 
 dev_dependencies:
